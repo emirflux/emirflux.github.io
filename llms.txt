@@ -1,0 +1,19 @@
+﻿# emirflux — Agent-Readable Web Infrastructure & Open Benchmarks
+
+> MIT open-source benchmarks, Rust/Python CLIs, GitHub Actions, and MCP servers for AI agent readability and AI search discovery.
+
+## Interactive Explorers (GitHub Pages)
+- [Coding-Agent SDK Bench (50 API Docs HTTP Signals)](https://emirflux.github.io/coding-agent-sdk-bench/)
+- [Open GEO Benchmarks (10 GEO Tools + 10,344 Domains)](https://emirflux.github.io/open-geo-benchmarks/)
+
+## Core Repositories (MIT)
+- [emirflux/ornitorank (CLI, CI Gate, 10-tool MCP)](https://github.com/emirflux/ornitorank)
+- [emirflux/slimdom (3.20 MB Rust HTML Compressor CLI + MCP)](https://github.com/emirflux/slimdom)
+- [emirflux/coding-agent-sdk-bench](https://github.com/emirflux/coding-agent-sdk-bench)
+- [emirflux/open-geo-benchmarks](https://github.com/emirflux/open-geo-benchmarks)
+
+## Open Data APIs (No Auth · HTTPS · CORS `*`)
+- https://ornitorank.me/api/public/benchmark
+- https://ornitorank.me/api/public/sdk-bench
+- https://ornitorank.me/api/public/industries
+- https://ornitorank.me/benchmarks/coding-agent-sdk-bench-2026

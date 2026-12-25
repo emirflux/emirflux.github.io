@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>emirflux — Open Benchmarks &amp; Agent Infrastructure</title>
+    <link>https://emirflux.github.io/</link>
+    <description>MIT benchmarks, Rust/Python CLIs, GitHub Actions, and MCP servers by emirflux / OrnitoRank.</description>
+    <language>en-us</language>
+    <atom:link href="https://emirflux.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Coding-Agent SDK Bench v2026.12.25 — Interactive Explorer &amp; CI Action</title>
+      <link>https://emirflux.github.io/coding-agent-sdk-bench/</link>
+      <guid isPermaLink="true">https://emirflux.github.io/coding-agent-sdk-bench/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Deterministic HTTP agent-readability audit across 50 API/SDK docs (49/50 HTTP 200, 11/49 missing Accept: text/markdown, 3/49 non-405 /llms.txt errors).</description>
+    </item>
+    <item>
+      <title>Open GEO Benchmarks v2026.12.25 — 10,344-Domain Index &amp; Tool Matrix</title>
+      <link>https://emirflux.github.io/open-geo-benchmarks/</link>
+      <guid isPermaLink="true">https://emirflux.github.io/open-geo-benchmarks/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Reproducible 5-test GEO Engine comparison matrix + 10,344 global domains (53.1% of reachable sites lack Entity JSON-LD).</description>
+    </item>
+    <item>
+      <title>slimdom v0.3.2 — Cross-Platform Rust HTML Compressor &amp; MCP Server</title>
+      <link>https://github.com/emirflux/slimdom/releases/tag/v0.3.2</link>
+      <guid isPermaLink="true">https://github.com/emirflux/slimdom/releases/tag/v0.3.2</guid>
+      <pubDate>Fri, 25 Dec 2026 15:40:00 GMT</pubDate>
+      <description>3.20 MB single-binary Rust CLI + stdio MCP server compressing bloated HTML by 89.5%-97.2% (~1 ms/page warm).</description>
+    </item>
+  </channel>
+</rss>
